@@ -44,10 +44,17 @@
 * User should have a UI component to be able to update food items.
 
 11. User will be able to create a review for a food item purchased.
-* User will only be able create a review for a food item purchas 
+* User will only be able create only one review for a food item purchased
+* May need purchase history to enable user to review items that they have purchased
+* Average rating for items should be calculated and updated accordingly
 
 12. User will be able to update a review for a food item purchased.
+* User should be able to edit/access a form to update their review
+* Average rating for items should be calculated and updated accordingly
 
 13. User will be able to delete a review for a food item purchased.
+* User should be able to delete a review that they own
+* Average rating for items should be calculated and updated accordingly
 
-14. 
+14. User will be able to search for categories and items based on tags (categories, vendors).
+*Categories and vendors should have their own tags when creating the store/items
