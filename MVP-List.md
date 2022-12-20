@@ -9,7 +9,8 @@
   * Access the cart
   * Create/edit/delete reviews on food products
 - Logged in users are redirected to home page
-- Logged out users can only access the home page
+- Logged out users can only access the home page and other store pages.
+
 
 ##  Product Listings
 - Logged in users can create/edit/delete food products in their store/profile page
