@@ -1,5 +1,6 @@
-MVP SECTION HERE
+# MVP List
 
+## Hosting on Render
 
 ##  Account Login/Logout/Signup/Demo
 - Users can sign up, log in, and log out.
@@ -15,7 +16,17 @@ MVP SECTION HERE
 - Products will be sorted(relative by distance to logged in user) on the home page
 
 ##  Comments / Reviews
+- Logged in users will be able to create reviews on individual products
+- Only the owner of the review will be able to edit and delete their reviews
+
 ##  Shopping Cart
-##  Search
+- User can add/update/remove items from a cart
+  * Descriptions and quantity is shown for each individual item
+  * When order is submitted, a payment window 
+
+##  Search Bar
+
+- Search through all products on the app and filter out by product name or category
+
 ##  Bonus: Categories
-##  Bonus: Favorites
+- Every product has
