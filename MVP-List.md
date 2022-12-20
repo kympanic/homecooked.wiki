@@ -1,8 +1,8 @@
 MVP SECTION HERE
 
 ###  Product Listings
-###  Shopping Cart
 ###  Comments / Reviews
+###  Shopping Cart
 ###  Search
 ###  Bonus: Categories
 ###  Bonus: Favorites
