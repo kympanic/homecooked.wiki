@@ -22,11 +22,13 @@
 ##  Shopping Cart
 - User can add/update/remove items from a cart
   * Descriptions and quantity is shown for each individual item
-  * When order is submitted, a payment window 
+  * When reviewing the order, a payment window will be included for the user to fill out
+  * Order is finalized once the submit button is clicked
 
 ##  Search Bar
 
 - Search through all products on the app and filter out by product name or category
+- In the
 
 ##  Bonus: Categories
 - Every product has
