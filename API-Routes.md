@@ -6,11 +6,11 @@ Our Homecooked web application uses the following list of API routes to dynamica
   * GET **api/meals**
 - User can create a meal to be sold
   * POST **api/meals**
-- User can see all the specific details of a meal
+- User can see all the specific details of a meal based on id
   * GET **api/meals/:id**
-- User can update a specific meal
+- User can update a specific meal 
   * PUT **api/meals/:id**
-- User can delete a specific meal
+- User can delete a specific meal 
   * DELETE **api/meals/:id**
 
 ## Reviews/Comments
@@ -20,18 +20,18 @@ Our Homecooked web application uses the following list of API routes to dynamica
 - User can post a comment on a food item
   * POST **api/meals/:id/comments**
 - User can update a comment that they created
-  * PUT **api/meals/:id/comments/:id**
+  * PUT **api/comments/:id
 - User can delete a comment that they posted
-  * DELETE **api/meals/:id/comments/:id**
+  * DELETE **api/comments/:id
 
 ## Payment
 
 - Logged in user can view their saved payment info 
-  * GET **api/users/:id/payment**
+  * GET **api/payments/:id
 - User can create payment info
-  * POST **api/users/:id/payment**
+  * POST **api/payments**
 - User can update their payment
-  * PUT **api/users/:id/payment**
+  * PUT **api/payments/:id**
 - User can delete their existing payment information
-  * DELETE **api/users/:id/payment**
+  * DELETE **api/payments/:id**
 
