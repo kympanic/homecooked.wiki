@@ -12,7 +12,7 @@ List of frontend routes that a user can access and interact with
 ## /signup
  - Displays a signup form
 
-## /user/:id
+## /users/:id
  - Displays a user's profile information
     * Basic information about the seller
     * Store name, list of goods they offer, pictures
@@ -21,8 +21,12 @@ List of frontend routes that a user can access and interact with
  - This page will show a form that will allow you to create a new meal
 
 ## /meals/:id
- - Page will display information about a meals price, description, and other details. A logged in user can update/delete if they are the owner of the meal
+ - Page will display information about a meals price, description, and other details.
  - Has option to add item to cart
  - Will also display the specific meals comments
    * Can create comments on product
    * Can edit, and delete comment only if they originally posted it
+
+## /meals/:id/edit
+ - A form will show to edit or delete an existing meal item based on id
+ - Only the owner of the meal can edit or delete
