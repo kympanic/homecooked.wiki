@@ -12,5 +12,5 @@ List of user stories for each feature and their respective acceptance criteria
 ## [API Routes](https://github.com/kympanic/homecooked/wiki/API-Routes)
 List of backend routes
 
-## [Frontend Routes](https://github.com/kympanic/homecooked/wiki/User-Stories)
+## [Frontend Routes](https://github.com/kympanic/homecooked/wiki/Frontend-Routes)
 List of frontend routes
