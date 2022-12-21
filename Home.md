@@ -10,7 +10,8 @@ Schema of the PostgresQL database
 List of user stories for each feature and their respective acceptance criteria
 
 ## [API Routes](https://github.com/kympanic/homecooked/wiki/API-Routes)
-List of backend routes
+List of API routes for the backend that will be used by the frontend routes to access the data
+from the database
 
 ## [Frontend Routes](https://github.com/kympanic/homecooked/wiki/Frontend-Routes)
-List of frontend routes
+Routes that return HTML pages for the user
