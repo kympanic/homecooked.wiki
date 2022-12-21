@@ -23,4 +23,4 @@ List of frontend routes that a user can access and interact with
  - Page will display information about a meals price, description, and other details. A logged in user can update/delete if they are the owner of the meal
  - Will also display the specific meals comments
  - Can create comments on product
- - Can edit, and delete comment if they posted the comment
+ - Can edit, and delete comment only if they originally posted it
