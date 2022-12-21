@@ -30,3 +30,9 @@ List of frontend routes that a user can access and interact with
 ## /meals/:id/edit
  - A form will show to edit or delete an existing meal item based on id
  - Only the owner of the meal can edit or delete
+
+## /user/:id/payments
+ - Page displays a list of payment methods for the logged in user
+
+## /user/:id/payments/:id/edit
+ - A form will be displayed to edit/delete payment
