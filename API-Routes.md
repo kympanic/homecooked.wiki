@@ -22,7 +22,7 @@ Our Homecooked web application uses the following list of API routes to dynamica
 - User can update a comment that they created
   * PUT **api/reviews/:id**
 - User can delete a comment that they posted
-  * DELETE **api/comments/:id**
+  * DELETE **api/reviews/:id**
 
 ## Payment
 
