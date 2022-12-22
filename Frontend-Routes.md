@@ -3,7 +3,8 @@ List of frontend routes that a user can access and interact with
 ## / (Homepage)
  - Information about our website
  - Search Bar that renders the food item based on what user inputs
- - List of meals available sorted by distance
+ - List of vendors available sorted by distance
+   * Each vendor will have a category attached to their store
    * Can add a selected meal to the cart
 
 ## /login
