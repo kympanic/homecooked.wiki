@@ -16,11 +16,11 @@ Our Homecooked web application uses the following list of API routes to dynamica
 ## Reviews/Comments
 
 - Logged in user can view all of the comments for a specific food item
-  * GET **api/meals/:id/comments**
+  * GET **api/meals/:id/reviews**
 - User can post a comment on a food item
-  * POST **api/meals/:id/comments**
+  * POST **api/meals/:id/reviews**
 - User can update a comment that they created
-  * PUT **api/comments/:id**
+  * PUT **api/reviews/:id**
 - User can delete a comment that they posted
   * DELETE **api/comments/:id**
 
