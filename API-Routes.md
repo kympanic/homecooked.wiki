@@ -1,23 +1,23 @@
-Our Homecooked web application uses the following list of API routes to dynamically update web pages
+## Our Homecooked web application uses the following list of API routes to dynamically update web pages
 
-## Meals
+## Product
 
 - A logged in user can view all of the meals that are being offered 
-  * GET **api/meals**
+  * GET **api/products**
 - A user will see all the meals for the specific vendor dependent on userId
-  * GET **api/meals/:userId
+  * GET **api/products/:userId
 - User can create a meal to be sold
-  * POST **api/meals**
+  * POST **api/products**
 - User can see all the specific details of a meal based on id
-  * GET **api/meals/:id**
+  * GET **api/products/:id**
 - User can update a specific meal 
-  * PUT **api/meals/:id**
+  * PUT **api/products/:id**
 - User can delete a specific meal 
-  * DELETE **api/meals/:id**
+  * DELETE **api/products/:id**
 - User can retrieve all comments for a specific meal
-  * GET **api/meals/:id/reviews**
+  * GET **api/products/:id/reviews**
 - User can post a comment on a food item
-  * POST **api/meals/:id/reviews**
+  * POST **api/products/:id/reviews**
 
 
 ## Reviews/Comments
