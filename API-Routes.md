@@ -5,7 +5,7 @@
 - A logged in user can view all of the meals that are being offered 
   * GET **api/products**
 - A user will see all the meals for the specific vendor dependent on userId
-  * GET **api/products/:userId
+  * GET **api/users/:userid/products
 - User can create a meal to be sold
   * POST **api/products**
 - User can update a specific meal 
