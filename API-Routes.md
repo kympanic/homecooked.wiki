@@ -8,8 +8,6 @@
   * GET **api/products/:userId
 - User can create a meal to be sold
   * POST **api/products**
-- User can see all the specific details of a meal based on id
-  * GET **api/products/:id**
 - User can update a specific meal 
   * PUT **api/products/:id**
 - User can delete a specific meal 
