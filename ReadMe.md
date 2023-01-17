@@ -16,7 +16,10 @@ Home Page:
 
 
 Code Snippets:
-The cart was a communal effort to create -- we 
+The cart was a communal effort to create -- we all worked together and built it over two days of research and working together to figure out how to implement it successfully.
+<img width="1440" alt="image" src="https://dudemastersongbucket.s3.amazonaws.com/cart_code_snippet.PNG">
+
+This culminated with having to spend hours trying to figure out a problem that was ultimately due to not passing an id value to the state when the update count action was taken- funny how a small thing like that could both be so hard to figure out and cause such a huge problem.
 
 
 
