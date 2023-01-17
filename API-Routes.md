@@ -40,7 +40,13 @@
 ## Orders
 
 - Logged in user can view all their previous orders
-  * GET **api/users/:id/orders
-(current user)
+  * GET **api/users/:id/orders**
+- Logged in user can add a order
+  * POST **api/users/orders**
 
-## 
+## User
+
+- Logged in user can edit a user based on User id
+ * PUT **api/users/id**
+- Logged in user can edit their profile based on id
+ * PUT **api/users/profile**
