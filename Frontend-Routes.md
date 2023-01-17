@@ -3,9 +3,9 @@ List of frontend routes that a user can access and interact with
 ## / (Homepage)
  - Information about our website
  - Search Bar that renders the food item based on what user inputs
- - List of vendors available sorted by distance
+ - List of vendors available
    * Each vendor will have a category attached to their store
-   * Can add a selected meal to the cart
+  
 
 ## /login
  - This page displays a login form
@@ -16,24 +16,20 @@ List of frontend routes that a user can access and interact with
 ## /users/:id
  - Displays a user's profile information
     * Basic information about the seller
-    * Store name, list of goods they offer, pictures
+    * Store name and reviews they have made can be seen here
 
-## /user/:id/meals
- - This page will show a form that will allow you to create a new meal
+## /store/:id
+ - Store page with meal and reviews information
+ - Vendor can edit their products and store information here
+ - Reviews are shown at the bottom on any products that the vendor sells
+ - User that is not the vendor can add/edit/delete their reviews. Also can add items to a cart
 
-## /meals/:id
- - Page will display information about a meals price, description, and other details.
- - Has option to add item to cart
- - Will also display the specific meals comments
-   * Can create comments on product
-   * Can edit, and delete comment only if they originally posted it
+## /cart
+ - Page will display information about a meals price, description, and other details
+ - Has option to add or remove items from the cart
+ - User can add or use existing payment which will direct them to the orders page
 
-## /meals/:id/edit
- - A form will show to edit or delete an existing meal item based on id
- - Only the owner of the meal can edit or delete
-
-## /user/:id/payments
- - Page displays a list of payment methods for the logged in user
-
-## /user/:id/payments/:id/edit
- - A form will be displayed to edit/delete payment
+## /orders/:id
+ - User can add or delete items from their cart
+ - Has option to edit payment
+ - Selecting payment will open a modal to submit an order. Once order is submitted, an order is created in the backend and the cart is emptied
