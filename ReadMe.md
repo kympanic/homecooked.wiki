@@ -17,3 +17,9 @@ Home Page:
 
 Code Snippets:
 The cart was a communal effort to create -- we 
+
+
+
+
+Database Schema: 
+<img width="1179" alt="image" src="https://user-images.githubusercontent.com/1787106/212827342-aa9d662f-af3a-441c-b3a9-8b9b9fc614e7.png">
