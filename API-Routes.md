@@ -47,6 +47,6 @@
 ## User
 
 - Logged in user can edit a user based on User id
- * PUT **api/users/id**
+ * PUT **api/users/:id**
 - Logged in user can edit their profile based on id
  * PUT **api/users/profile**
