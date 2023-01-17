@@ -7,7 +7,7 @@ Packages Used: [FontAwesome](https://fontawesome.com/icons?d=gallery&m=free), [Z
 [HomeCooked]([https://home-cooked-app.onrender.com/] to App.
 
 Home Page:
-<img width="1415" alt="image" src="https://user-images.githubusercontent.com/1787106/212826579-88a283ea-d4ab-4087-87c0-1b71514f1199.png">
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/1787106/212826919-fa8c6570-6a65-45b9-ad1f-06c2ba2087dd.png">
 
 
 
