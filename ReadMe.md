@@ -22,6 +22,11 @@ The cart was a communal effort to create -- we all worked together and built it 
 This culminated with having to spend hours trying to figure out a problem that was ultimately due to not passing an id value to the state when the update count action was taken- funny how a small thing like that could both be so hard to figure out and cause such a huge problem.
 
 
+Also, this little bit of the profile page is Alex's favorite contribution:
+<img width="1440" alt="image" src="https://dudemastersongbucket.s3.amazonaws.com/profile_code_snippet.PNG">
+
+He thinks it's an incredibly funny use of empty space.
+
 
 
 Database Schema: 
