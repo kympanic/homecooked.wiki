@@ -1,5 +1,5 @@
 
-Introduction: A full stack application that purports to replicate the Etsy website, with a focus on two main features: Products and Reviews, and several partial CRUD features including Search, Orders, and Cart.
+Introduction: A full stack application that purports to replicate the Etsy website (with a homecooked food twist), with a focus on two main features: Products and Reviews, and several partial CRUD features including Search, Orders, Payments, and Cart.
 
 Technologies Used: Backend: Flask, SQL Alchemy, Python, JavaScript, NodeJS; Frontend: ReactJS, Redux, NodeJS
 Packages Used: [FontAwesome](https://fontawesome.com/icons?d=gallery&m=free), [Zipcode](https://github.com/buddyeorl/zipcode-city-distance-pkg), [Redux Persist](https://www.npmjs.com/package/redux-persist).
